@@ -1,0 +1,39 @@
+{
+  "c2former": {
+    "repository": "yuanmaoxun/C2Former",
+    "commit": "64291fb4522df7f93140c5ee18a085203fc29c20",
+    "directory": "C2Former-source",
+    "files": {
+      "mmrotate/models/backbones/c2former_resnet.py": "560d4f02cd45bd47bba59db28545eefdac82160db9aa782f0e8b442e228c3c09"
+    }
+  },
+  "calnet": {
+    "repository": "hexiao0275/CALNet-Dronevehicle",
+    "commit": "350ac7c5e03c005a3dda17bb3a495d3e443b1784",
+    "directory": "CALNet",
+    "files": {
+      "models/common.py": "e0ae97aea9c438cfa26c7dabb8c29a7797ae9c4246fc9fabcbe84cf98f43f027"
+    }
+  },
+  "e2e-mfd": {
+    "repository": "icey-zhang/E2E-MFD",
+    "commit": "c3c8be2902568760f911c5ce47b1544fef1495d1",
+    "directory": "E2E-MFD-source",
+    "files": {
+      "mmrotate/models/detectors/fusion.py": "edc405893691ef417bcd9ce626df950f4f20d64994589a3492d158931598897f",
+      "mmrotate/models/detectors/pytorch_ssim/__init__.py": "aaaa9d3f4e3316f0de910148d6c4cc3b6fc32e9f1672155cb2e910a93d8b8329",
+      "mmrotate/models/detectors/loss.py": "d31df7be1345bf2d08ac94d99961e174a77b858609f43ebb981f635f72a0cdf9",
+      "mmrotate/adm/optim/aligned/solver.py": "de7df294923fe586a6817f9794a4edad98e42c00a6986fd79a38dc3e41e12805"
+    }
+  },
+  "m2d-lif": {
+    "repository": "Zhao-Tian-yi/M2D-LIF",
+    "commit": "210c7ca22b7670e7d4629cca995427bf7e74653f",
+    "directory": "M2D-LIF-source",
+    "files": {
+      "ultralytics/nn/modules/conv.py": "19d68910e26e90741a92abc98a7e2b46b3061af4883741f3ad0d0ca3e60c360d",
+      "ultralytics/nn/modules/block.py": "bba7913200b3201c569baeefc97395205de5ac462252c68629e3be7cac10a148",
+      "ultralytics/engine/trainer.py": "cf3cfd082caf1d827f12de690a077f06bfcffdabedf6d171de070c3547a8f2c3"
+    }
+  }
+}
