@@ -1,0 +1,9 @@
+{
+  "encoder": 0.75,
+  "decoder": 0.35,
+  "head": 0.25,
+  "temperature": 0.5,
+  "luminance": 1.5,
+  "source_offset": 0.0,
+  "batch_size": 12
+}
