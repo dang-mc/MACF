@@ -1,0 +1,37 @@
+{
+  "model": "MACF",
+  "shards": [
+    {
+      "file": "macf-01-of-06.safetensors",
+      "sha256": "0779f53c325ac040fc53aafe4d00e60d3bc87a19f0d1fb9c9945a49925dba5a7"
+    },
+    {
+      "file": "macf-02-of-06.safetensors",
+      "sha256": "c33eab1a5da71423bf6fd2d0eaccf2e6a21e58f0b8182b3485242f3cba49f74f"
+    },
+    {
+      "file": "macf-03-of-06.safetensors",
+      "sha256": "1b554133b62ac4a7e0df3e93200fdf5d5b358a5ca33885657c6d6a95377de246"
+    },
+    {
+      "file": "macf-04-of-06.safetensors",
+      "sha256": "14ab10e13a57bbe595e4e54359b1e165bd6b5776e2e141a66b687c092c93280f"
+    },
+    {
+      "file": "macf-05-of-06.safetensors",
+      "sha256": "3e45b604f476942cdaf7c7dd0d414129996d8d8e887c0dacd98c869e812a65bc"
+    },
+    {
+      "file": "macf-06-of-06.safetensors",
+      "sha256": "e8639b920f3d9446668aa06a973833e0ea383bb078e49ee16a804ac113cb1bb8"
+    }
+  ],
+  "dronevehicle": {
+    "file": "macf-dronevehicle.safetensors",
+    "sha256": "319172c1d8c7947c604d596e1768f5c2ee144c1d8ba42477d258ea05cb23cf10"
+  },
+  "source_initial": {
+    "file": "macf-source-init.safetensors",
+    "sha256": "c067c1acbf2299e9cec72eca2567fc786cb899d2694e67368365e9c5c4ca2695"
+  }
+}
